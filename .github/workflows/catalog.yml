@@ -1,0 +1,47 @@
+# ШАБЛОН для library-registry/.github/workflows/catalog.yml.
+# Он не запускается в текущем Android-репозитории.
+# В реестр нужно также скопировать tools/build_catalog.py.
+name: Publish catalog
+on:
+  push:
+    branches: [main]
+    paths: ['sources.json', 'directions/**', 'tools/**', '.github/workflows/catalog.yml']
+  workflow_dispatch:
+# Расписание намеренно не включено до оценки трафика и расхода Actions.
+permissions:
+  contents: read
+concurrency:
+  group: catalog-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/configure-pages@v5
+        id: pages
+      - name: Build trusted catalog
+        run: >-
+          python tools/build_catalog.py --registry . --fetch
+          --output build/site --base-url "$PAGES_URL"
+        env:
+          PAGES_URL: ${{ steps.pages.outputs.base_url }}
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: build/site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment

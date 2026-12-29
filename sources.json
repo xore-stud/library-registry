@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "chem",
+      "repository": "xore-stud/lectures-chem",
+      "branch": "main",
+      "enabled": true
+    },
+    {
+      "id": "bio",
+      "repository": "xore-stud/lectures-bio",
+      "branch": "main",
+      "enabled": true
+    },
+    {
+      "id": "mahp",
+      "repository": "xore-stud/lectures-mahp",
+      "branch": "main",
+      "enabled": true
+    },
+    {
+      "id": "common",
+      "repository": "xore-stud/lectures-common",
+      "branch": "main",
+      "enabled": true
+    }
+  ]
+}

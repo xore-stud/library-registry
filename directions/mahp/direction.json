@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "mahp",
+  "title": "МАХП",
+  "order": 3,
+  "subjects": [
+    {
+      "id": "ecology",
+      "title": "Экология",
+      "order": 1,
+      "source_id": "mahp",
+      "collection_id": "ecology-mahp"
+    },
+    {
+      "id": "colloid",
+      "title": "Коллоидная химия",
+      "order": 2,
+      "source_id": "mahp",
+      "collection_id": "colloid-mahp"
+    },
+    {
+      "id": "fhma",
+      "title": "ФХМА",
+      "order": 3,
+      "source_id": "mahp",
+      "collection_id": "fhma-mahp"
+    }
+  ]
+}
