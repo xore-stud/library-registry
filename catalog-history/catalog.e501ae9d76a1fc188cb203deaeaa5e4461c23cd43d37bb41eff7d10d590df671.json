@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "directions": [
+    {
+      "id": "chemical-technology",
+      "title": "Химическая технология",
+      "order": 1,
+      "subjects": [
+        {
+          "id": "hgs",
+          "title": "ХГС",
+          "order": 1,
+          "source_id": "chem",
+          "collection_id": "hgs"
+        },
+        {
+          "id": "organic-special",
+          "title": "Спецглавы органики",
+          "order": 2,
+          "source_id": "chem",
+          "collection_id": "organic-special"
+        },
+        {
+          "id": "colloid",
+          "title": "Коллоидная химия",
+          "order": 3,
+          "source_id": "chem",
+          "collection_id": "colloid-chem"
+        },
+        {
+          "id": "fhma",
+          "title": "ФХМА",
+          "order": 4,
+          "source_id": "chem",
+          "collection_id": "fhma-chem"
+        }
+      ]
+    },
+    {
+      "id": "biotechnology",
+      "title": "Биотехнология",
+      "order": 2,
+      "subjects": [
+        {
+          "id": "ecology",
+          "title": "Экология",
+          "order": 1,
+          "source_id": "bio",
+          "collection_id": "ecology-bio"
+        },
+        {
+          "id": "colloid",
+          "title": "Коллоидная химия",
+          "order": 2,
+          "source_id": "bio",
+          "collection_id": "colloid-bio"
+        },
+        {
+          "id": "fhma",
+          "title": "ФХМА",
+          "order": 3,
+          "source_id": "bio",
+          "collection_id": "fhma-bio"
+        }
+      ]
+    },
+    {
+      "id": "mahp",
+      "title": "МАХП",
+      "order": 3,
+      "subjects": [
+        {
+          "id": "ecology",
+          "title": "Экология",
+          "order": 1,
+          "source_id": "mahp",
+          "collection_id": "ecology-mahp"
+        },
+        {
+          "id": "colloid",
+          "title": "Коллоидная химия",
+          "order": 2,
+          "source_id": "mahp",
+          "collection_id": "colloid-mahp"
+        },
+        {
+          "id": "fhma",
+          "title": "ФХМА",
+          "order": 3,
+          "source_id": "mahp",
+          "collection_id": "fhma-mahp"
+        }
+      ]
+    }
+  ],
+  "collections": [
+    {
+      "source_id": "chem",
+      "id": "colloid-chem",
+      "title": "Коллоидная химия",
+      "lectures": [
+        {
+          "number": 1,
+          "title": "",
+          "size_bytes": 12929643,
+          "sha256": "6f9ca8d4df342d3628c133440608f512c560f7e3b964031a1ea7f883b47a7415",
+          "url": "https://raw.githubusercontent.com/xore-stud/lectures-chem/4a8497e79d938482ab564b03851f6947a930a76c/collections/colloid-chem/lectures/lecture-0001.pdf"
+        }
+      ]
+    },
+    {
+      "source_id": "chem",
+      "id": "fhma-chem",
+      "title": "ФХМА",
+      "lectures": []
+    },
+    {
+      "source_id": "chem",
+      "id": "hgs",
+      "title": "ХГС",
+      "lectures": []
+    },
+    {
+      "source_id": "chem",
+      "id": "organic-special",
+      "title": "Спецглавы органики",
+      "lectures": []
+    },
+    {
+      "source_id": "bio",
+      "id": "colloid-bio",
+      "title": "Коллоидная химия",
+      "lectures": []
+    },
+    {
+      "source_id": "bio",
+      "id": "ecology-bio",
+      "title": "Экология",
+      "lectures": []
+    },
+    {
+      "source_id": "bio",
+      "id": "fhma-bio",
+      "title": "ФХМА",
+      "lectures": []
+    },
+    {
+      "source_id": "mahp",
+      "id": "colloid-mahp",
+      "title": "Коллоидная химия",
+      "lectures": []
+    },
+    {
+      "source_id": "mahp",
+      "id": "ecology-mahp",
+      "title": "Экология",
+      "lectures": []
+    },
+    {
+      "source_id": "mahp",
+      "id": "fhma-mahp",
+      "title": "ФХМА",
+      "lectures": []
+    }
+  ],
+  "revision": "6ab315c1fee0286c6698",
+  "generated_at": "2026-12-29T08:49:16.650673+00:00"
+}

@@ -24,7 +24,21 @@ jobs:
           python-version: '3.12'
       - uses: actions/configure-pages@v5
         id: pages
-      - name: Build trusted catalog
+      - name: Restore previous catalog versions
+        # Pages может кешировать version.json после смены публикации.
+        # Сохраняем старые версионированные JSON для таких ссылок.
+        uses: actions/cache@v4
+        with:
+          path: build/site
+          key: catalog-history-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: catalog-history-
+      - name: Seed previously published catalogs
+        run: |
+          mkdir -p build/site
+          if [ -d catalog-history ]; then
+            cp catalog-history/catalog.*.json build/site/
+          fi
+      - name: Build trusted catalog JSON
         run: >-
           python tools/build_catalog.py --registry . --fetch
           --output build/site --base-url "$PAGES_URL"
