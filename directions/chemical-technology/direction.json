@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "chemical-technology",
-  "title": "Химическая технология",
+  "title": "Химическая технология БАВ",
   "order": 1,
   "subjects": [
     {
