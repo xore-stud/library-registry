@@ -59,6 +59,13 @@
       "order": 8,
       "source_id": "common",
       "collection_id": "organic-chemistry-3"
+    },
+    {
+      "id": "filosofy-1",
+      "title": "Философия",
+      "order": 9,
+      "source_id": "common",
+      "collection_id": "filosofy-1"
     }
   ]
 }
