@@ -1,1 +1,64 @@
-Архив
+{
+  "schema_version": 1,
+  "id": "archive",
+  "title": "Архив лекций",
+  "order": 4,
+  "subjects": [
+    {
+      "id": "general-chemistry-1",
+      "title": "Общая Химия (1 семестр)",
+      "order": 1,
+      "source_id": "common",
+      "collection_id": "general-chemistry-1"
+    },
+    {
+      "id": "chemistry-elements-2",
+      "title": "Химия Элементов (2 семестр)",
+      "order": 2,
+      "source_id": "common",
+      "collection_id": "chemistry-elements-2"
+    },
+    {
+      "id": "physics-2",
+      "title": "Физика (2 семестр)",
+      "order": 3,
+      "source_id": "common",
+      "collection_id": "physics-2"
+    },
+    {
+      "id": "engineering-graphics-1",
+      "title": "Инженерная Графика (1 семестр)",
+      "order": 4,
+      "source_id": "common",
+      "collection_id": "engineering-graphics-1"
+    },
+    {
+      "id": "physics-3",
+      "title": "Физика (3 семестр)",
+      "order": 5,
+      "source_id": "common",
+      "collection_id": "physics-3"
+    },
+    {
+      "id": "analytical-chemistry-3",
+      "title": "Аналитическая химия (3 семестр)",
+      "order": 6,
+      "source_id": "common",
+      "collection_id": "analytical-chemistry-3"
+    },
+    {
+      "id": "physical-chemistry-3",
+      "title": "Физическая химия (3 семестр)",
+      "order": 7,
+      "source_id": "common",
+      "collection_id": "physical-chemistry-3"
+    },
+    {
+      "id": "organic-chemistry-3",
+      "title": "Органическая химия (3 семестр)",
+      "order": 8,
+      "source_id": "common",
+      "collection_id": "organic-chemistry-3"
+    }
+  ]
+}
