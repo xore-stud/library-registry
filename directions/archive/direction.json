@@ -6,14 +6,14 @@
   "subjects": [
     {
       "id": "general-chemistry-1",
-      "title": "Общая Химия (1 семестр)",
+      "title": "Общая химия (1 семестр)",
       "order": 1,
       "source_id": "common",
       "collection_id": "general-chemistry-1"
     },
     {
       "id": "chemistry-elements-2",
-      "title": "Химия Элементов (2 семестр)",
+      "title": "Химия элементов (2 семестр)",
       "order": 2,
       "source_id": "common",
       "collection_id": "chemistry-elements-2"
@@ -27,7 +27,7 @@
     },
     {
       "id": "engineering-graphics-1",
-      "title": "Инженерная Графика (1 семестр)",
+      "title": "Инженерная графика (1 семестр)",
       "order": 4,
       "source_id": "common",
       "collection_id": "engineering-graphics-1"
